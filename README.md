@@ -62,8 +62,7 @@ GEMINI_API_KEY=votre_cle_api
 GEMINI_MODEL=gemini-flash-latest
 ```
 
-Ne publiez jamais votre fichier `.env` ni votre clé API. Le fichier `.env` est
-exclu du dépôt par `.gitignore`.
+
 
 ## Structure
 
